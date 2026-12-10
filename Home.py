@@ -1259,10 +1259,15 @@ elif tab == 6:
     st.divider()
     st.subheader("📥 Generate renewal deck")
     col_btn,col_info=st.columns([1,3])
+    _deck_ok = os.path.exists("google_token.pickle")
     with col_btn:
-        generate=st.button("🎯 Generate renewal deck",type="primary",width='stretch')
+        generate=st.button("🎯 Generate renewal deck",type="primary",width='stretch',
+                           disabled=not _deck_ok)
     with col_info:
-        st.caption("Takes 15–30s · Calls Claude API once for narrative · Downloads as .pptx")
+        if _deck_ok:
+            st.caption("Takes 15–30s · Calls Claude API once for narrative · Downloads as .pptx")
+        else:
+            st.caption("Deck generation runs from Dil's local STARKos setup (it needs a Google sign-in this hosted app can't do). Ask Dil to generate the deck for your account.")
 
     if generate:
         from utils.slides_generator import generate_slides_deck, generate_slides_deck_with_charts

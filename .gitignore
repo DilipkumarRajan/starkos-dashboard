@@ -7,3 +7,6 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+
+google_oauth_credentials.json
+google_token.pickle
