@@ -22,6 +22,7 @@ CUSTOMERS = {
 
     "Hyland": {
         "schema":    "HYLAND_PUBLIC",
+        "xfind_schemas": ["HYLAND_PUBLIC"],
         "pendo_id":  "hyland",
         "pendo_ids": ['hyland', 'Hyland'],
         "go_live":   "2025-06-29",
@@ -154,6 +155,7 @@ CUSTOMERS = {
 
     "TraceLink": {
         "schema":    "TRACELINK_PUBLIC",
+        "xfind_schemas": ["TRACELINK_PUBLIC"],
         "pendo_id":  "tracelink",
         "pendo_ids": ['tracelink', 'Tracelink'],
         "go_live":   "2026-07-20",
@@ -407,6 +409,7 @@ CUSTOMERS = {
 
     "Grafana Labs": {
         "schema":    "GRAFANALABS_PUBLIC",
+        "xfind_schemas": ["GRAFANA_PUBLIC"],
         "pendo_id":  "grafanalabs",
         "pendo_ids": ['grafanalabs', 'Grafana Labs'],
         "go_live":   None,
@@ -435,6 +438,7 @@ CUSTOMERS = {
 
     "Appspace": {
         "schema":    "APPSPACE_PUBLIC",
+        "xfind_schemas": ["APPSPACE_PUBLIC"],
         "pendo_id":  "Appspace",
         "go_live":   "2023-01-01",
         "csm":       "",
@@ -614,6 +618,7 @@ CUSTOMERS = {
 
     "Vercara": {
         "schema":    "NSS_PUBLIC",
+        "xfind_schemas": ["NSS_PUBLIC"],
         "pendo_id":  "nss",
         "pendo_ids": ["nss", "Nss", "NSS"],
         "go_live":   "2022-01-01",
